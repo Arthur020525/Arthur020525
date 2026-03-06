@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello, I'm Arthur 👋
 
-<!--
-**Arthur020525/Arthur020525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 High School Student – Informatics for Internet  
+🏫 ETEC Prof. Armando José Farinazzo  
+📍 Fernandópolis, São Paulo – Brazil  
 
-Here are some ideas to get you started:
+💻 Currently learning programming and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Interests
+
+- Computer Science
+- Cybersecurity
+- Linux
+- Software Development
+
+## 💻 Technologies
+
+- Java
+- Git
+- Linux
+- Web Development (learning)
+
+## 🎯 Goals
+
+My goal is to study **Computer Science** and work with **technology internationally**, focusing on **cybersecurity and advanced computing**.
+
+## 📚 Currently
+
+- Studying at ETEC (2nd year – Informatics for Internet)
+- Building programming knowledge
+- Exploring new technologies
+
+---
+
+⭐ Always learning and building new projects.
